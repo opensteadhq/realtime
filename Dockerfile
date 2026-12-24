@@ -107,6 +107,10 @@ RUN mix release
 # the compiled release and other runtime necessities
 FROM ${RUNNER_IMAGE}
 ARG SLOT_NAME_SUFFIX
+ARG VCS_REF
+LABEL org.opencontainers.image.source="https://github.com/opensteadhq/realtime" \
+      org.opencontainers.image.revision=$VCS_REF \
+      org.opencontainers.image.title="Openstead Realtime"
 
 ENV SLOT_NAME_SUFFIX="${SLOT_NAME_SUFFIX}" \
     LANG="en_US.UTF-8" \
