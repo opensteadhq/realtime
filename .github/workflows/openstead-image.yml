@@ -3,6 +3,7 @@ name: Openstead Realtime image
 on:
   push:
     branches: [openstead]
+    paths-ignore: [.github/workflows/openstead-export.yml]
   workflow_dispatch:
 
 permissions:
